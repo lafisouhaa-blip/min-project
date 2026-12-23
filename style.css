@@ -1,23 +1,10 @@
 @import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
 
-:root {
-  --bleu-nuit: #16333d;
-  --dore: #b89457;
-  --beige: #f7f3eb;
-  --blanc: #ffffff;
-  --beige-clair: #fcfaf6;
-  --texte: #40545a;
-}
-
-* {
-  box-sizing: border-box;
-}
-
 body {
   margin: 0;
   font-family: "Lato", sans-serif;
-  background: var(--beige);
-  color: var(--texte);
+  background: #f7f3eb;
+  color: #40545a;
 }
 
 header {
@@ -31,136 +18,55 @@ header {
 
 header h1 {
   font-family: "Playfair Display", serif;
-  color: var(--blanc);
-  font-size: 27px;
+  color: white;
 }
 
 nav {
   display: flex;
-  gap: 25px;
+  gap: 20px;
 }
 
 nav a {
   color: white;
   text-decoration: none;
-  font-weight: 600;
-  transition: color 0.3s;
 }
 
 nav a:hover {
-  color: var(--dore);
+  color: #b89457;
 }
 
 main {
   margin: 40px;
-  padding: 35px;
-  background: var(--blanc);
-  border-radius: 8px;
-  box-shadow: 0 5px 20px #16333d12;
+  padding: 30px;
+  background: #ffffff;
+  color: #40545a;
 }
 
 main h2 {
   font-family: "Playfair Display", serif;
-  font-size: 30px;
-  color: var(--bleu-nuit);
-  border-bottom: 2px solid var(--dore);
-  padding-bottom: 12px;
-}
-
-main > p {
-  color: var(--texte);
-  line-height: 1.7;
+  color: #16333d;
 }
 
 .room-container {
   display: flex;
   align-items: center;
-  gap: 35px;
-  margin-top: 25px;
+  gap: 30px;
 }
 
 .room-form {
   width: 50%;
-  background: var(--beige-clair);
-  padding: 20px;
-  border-radius: 8px;
-}
-
-.room-form table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.room-form td {
-  padding: 13px 10px;
-  vertical-align: top;
-  border-bottom: 1px solid #e9e0d1;
-}
-
-.room-form td:first-child {
-  color: var(--bleu-nuit);
-  font-weight: 700;
-  min-width: 110px;
-}
-
-label {
-  display: block;
-  margin-bottom: 12px;
-  color: var(--texte);
-  cursor: pointer;
-}
-
-input[type="radio"],
-input[type="checkbox"] {
-  accent-color: var(--dore);
-  cursor: pointer;
-}
-
-select {
-  padding: 10px;
-  border: 1px solid var(--dore);
-  border-radius: 5px;
-  background: white;
-  color: var(--bleu-nuit);
-  font-family: "Lato", sans-serif;
-}
-
-.room-form small {
-  color: #927342;
-  font-style: italic;
-}
-
-input[type="submit"] {
-  padding: 12px 35px;
-  margin-top: 10px;
-  background: var(--bleu-nuit);
-  color: white;
-  border: 2px solid var(--dore);
-  border-radius: 5px;
-  font-family: "Lato", sans-serif;
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-input[type="submit"]:hover {
-  background: var(--dore);
-  color: var(--bleu-nuit);
+  color: #40545a;
 }
 
 .room-image {
   position: relative;
   width: 50%;
-  border: 4px solid var(--dore);
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 5px 15px #16333d25;
+  border: 3px solid #b89457;
 }
 
 .room-image img {
   width: 100%;
-  height: 380px;
+  height: 350px;
   object-fit: cover;
   display: block;
   transition: opacity 1.2s;
@@ -175,6 +81,45 @@ input[type="submit"]:hover {
 
 .room-image:hover .top {
   opacity: 1;
+}
+
+td {
+  padding: 10px;
+  vertical-align: top;
+  color: #40545a;
+}
+
+td:first-child {
+  color: #16333d;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  color: #40545a;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #b89457;
+}
+
+select {
+  background: #f7f3eb;
+  color: #16333d;
+  border: 1px solid #b89457;
+}
+
+input[type="submit"] {
+  padding: 10px 30px;
+  background: #16333d;
+  color: white;
+  border: 2px solid #b89457;
+}
+
+input[type="submit"]:hover {
+  background: #b89457;
+  color: #16333d;
 }
 
 div:has(input[type="submit"]:hover) img {
@@ -192,27 +137,4 @@ footer {
   text-align: center;
   background: #16333d;
   color: white;
-  line-height: 1.8;
-}
-
-@media (max-width: 800px) {
-  header {
-    flex-direction: column;
-    gap: 10px;
-    padding: 15px;
-  }
-
-  main {
-    margin: 15px;
-    padding: 20px;
-  }
-
-  .room-container {
-    flex-direction: column;
-  }
-
-  .room-form,
-  .room-image {
-    width: 100%;
-  }
 }
