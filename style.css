@@ -43,7 +43,6 @@ main {
   margin: 40px;
   padding: 30px;
   background: #ffffff;
-  color: #40545a;
 }
 
 main h2 {
@@ -59,7 +58,6 @@ main h2 {
 
 .room-form {
   width: 50%;
-  color: #40545a;
 }
 
 .room-image {
@@ -90,17 +88,26 @@ main h2 {
 td {
   padding: 10px;
   vertical-align: top;
-  color: #40545a;
 }
 
 td:first-child {
   color: #16333d;
 }
 
+i {
+  color: #b89457;
+  width: 20px;
+  margin-right: 6px;
+}
+
 label {
   display: block;
   margin-bottom: 10px;
-  color: #40545a;
+}
+
+label[for="duration"] {
+  display: inline;
+  margin-left: 6px;
 }
 
 input[type="radio"],
@@ -148,5 +155,4 @@ footer {
   text-align: center;
   background: #16333d;
   color: white;
-  margin-top: auto;
 }
