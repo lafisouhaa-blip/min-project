@@ -18,67 +18,93 @@
 
     <main>
       <h2>Chambre</h2>
-      <form action="login.html" method="get">
-        <table>
-          <tr>
-            <td><label for="bed">Type de lit :</label></td>
-            <td>
-              <select id="bed" name="bed">
-                <option value="1">1 lit pour 2 personnes</option>
-                <option value="2">2 lits pour 2 personnes</option>
-              </select>
-            </td>
-          </tr>
-          <tr>
-            <td>Catégorie :</td>
-            <td>
-              <label
-                ><input type="radio" name="stars" value="5" required /> 5
-                étoiles : +180 DT</label
-              >
-              <label
-                ><input type="radio" name="stars" value="4" /> 4 étoiles : +120
-                DT</label
-              >
-              <label
-                ><input type="radio" name="stars" value="3" /> 3 étoiles : +90
-                DT</label
-              >
-              <label
-                ><input type="radio" name="stars" value="2" /> 2 étoiles : +70
-                DT</label
-              >
-            </td>
-          </tr>
-          <tr>
-            <td>Services :</td>
-            <td>
-              <label
-                ><input type="checkbox" name="pool" /> Piscine : 15 DT</label
-              >
-              <label
-                ><input type="checkbox" checked disabled /> Petit-déjeuner
-                inclus</label
-              >
-              <label
-                ><input type="checkbox" name="dinner" /> Dîner : 15 DT</label
-              >
-              <label><input type="checkbox" name="spa" /> Spa</label>
-            </td>
-          </tr>
-          <tr>
-            <td colspan="2">
-              <img
-                src="https://media-cdn.tripadvisor.com/media/photo-s/16/fc/7e/8c/king-room-for-2-person.jpg"
-                alt="Chambre king pour 2 personnes"
-                width="400"
-              />
-            </td>
-          </tr>
-        </table>
 
-        <p><small>Un lit supplémentaire entraîne des frais de +8 %.</small></p>
-        <input type="submit" value="Réserver" />
+      <form action="login.html" method="get">
+        <div class="room-container">
+          <div class="room-form">
+            <table>
+              <tr>
+                <td>
+                  <label for="bed">Type de lit :</label>
+                </td>
+                <td>
+                  <select id="bed" name="bed">
+                    <option value="1">1 lit pour 2 personnes</option>
+                    <option value="2">2 lits pour 2 personnes</option>
+                  </select>
+                </td>
+              </tr>
+
+              <tr>
+                <td>Catégorie :</td>
+                <td>
+                  <label>
+                    <input type="radio" name="stars" value="5" required />
+                    5 étoiles : +180 DT
+                  </label>
+
+                  <label>
+                    <input type="radio" name="stars" value="4" />
+                    4 étoiles : +120 DT
+                  </label>
+
+                  <label>
+                    <input type="radio" name="stars" value="3" />
+                    3 étoiles : +90 DT
+                  </label>
+
+                  <label>
+                    <input type="radio" name="stars" value="2" />
+                    2 étoiles : +70 DT
+                  </label>
+                </td>
+              </tr>
+
+              <tr>
+                <td>Services :</td>
+                <td>
+                  <label>
+                    <input type="checkbox" name="pool" />
+                    Piscine : 15 DT
+                  </label>
+
+                  <label>
+                    <input type="checkbox" checked disabled />
+                    Petit-déjeuner inclus
+                  </label>
+
+                  <label>
+                    <input type="checkbox" name="dinner" />
+                    Dîner : 15 DT
+                  </label>
+
+                  <label>
+                    <input type="checkbox" name="spa" />
+                    Spa
+                  </label>
+                </td>
+              </tr>
+            </table>
+
+            <p>
+              <small> Un lit supplémentaire entraîne des frais de +8 %. </small>
+            </p>
+
+            <input type="submit" value="Réserver" />
+          </div>
+
+          <div class="room-image">
+            <img
+              src="https://media-cdn.tripadvisor.com/media/photo-s/16/fc/7e/8c/king-room-for-2-person.jpg"
+              alt="Chambre king pour 2 personnes"
+            />
+            <img
+              class="top"
+              src="https://i.travelapi.com/lodging/2000000/1740000/1737600/1737584/a99b8398_z.jpg"
+              alt="Chambre king pour 2 personnes"
+            />
+          </div>
+        </div>
       </form>
     </main>
 
