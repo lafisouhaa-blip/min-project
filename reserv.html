@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chambre</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Réservation de chambre</h1>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Chambre</h2>
+      <form action="login.html" method="get">
+        <table>
+          <tr>
+            <td><label for="bed">Type de lit :</label></td>
+            <td>
+              <select id="bed" name="bed">
+                <option value="1">1 lit pour 2 personnes</option>
+                <option value="2">2 lits pour 2 personnes</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>Catégorie :</td>
+            <td>
+              <label
+                ><input type="radio" name="stars" value="5" required /> 5
+                étoiles : +180 DT</label
+              >
+              <label
+                ><input type="radio" name="stars" value="4" /> 4 étoiles : +120
+                DT</label
+              >
+              <label
+                ><input type="radio" name="stars" value="3" /> 3 étoiles : +90
+                DT</label
+              >
+              <label
+                ><input type="radio" name="stars" value="2" /> 2 étoiles : +70
+                DT</label
+              >
+            </td>
+          </tr>
+          <tr>
+            <td>Services :</td>
+            <td>
+              <label
+                ><input type="checkbox" name="pool" /> Piscine : 15 DT</label
+              >
+              <label
+                ><input type="checkbox" checked disabled /> Petit-déjeuner
+                inclus</label
+              >
+              <label
+                ><input type="checkbox" name="dinner" /> Dîner : 15 DT</label
+              >
+              <label><input type="checkbox" name="spa" /> Spa</label>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2">
+              <img
+                src="https://media-cdn.tripadvisor.com/media/photo-s/16/fc/7e/8c/king-room-for-2-person.jpg"
+                alt="Chambre king pour 2 personnes"
+                width="400"
+              />
+            </td>
+          </tr>
+        </table>
+
+        <p><small>Un lit supplémentaire entraîne des frais de +8 %.</small></p>
+        <input type="submit" value="Réserver" />
+      </form>
+    </main>
+
+    <footer>
+      <p>
+        Contact : +216 93546738<br />
+        @gmail.com
+      </p>
+    </footer>
+  </body>
+</html>
