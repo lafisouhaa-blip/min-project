@@ -126,7 +126,7 @@ input[type="submit"]:hover {
   color: #16333d;
 }
 
-div:has(input[type="submit"]:hover) img {
+div:has(input[type="submit"]:hover) .room-image {
   animation: rebond 0.5s infinite alternate ease-in;
 }
 
