@@ -22,7 +22,6 @@ a {
   color: #16333d;
 }
 
-/* Navbar */
 .nav {
   display: flex;
   justify-content: space-between;
@@ -60,7 +59,6 @@ a {
   color: #d9b87c;
 }
 
-/* Boutons */
 .classe1,
 .classe2 {
   display: inline-block;
@@ -82,8 +80,6 @@ a {
   background-color: #16333d;
   color: white;
 }
-
-/* Grande photo */
 .hotel {
   min-height: 460px;
   display: flex;
@@ -107,8 +103,6 @@ a {
   font-size: 19px;
   margin: 10px 0 25px;
 }
-
-/* Sections */
 .section {
   max-width: 1100px;
   margin: 0 auto;
@@ -137,8 +131,6 @@ a {
   padding: 25px 20px;
   border-top: 3px solid #b89457;
 }
-
-/* Formulaire */
 form {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -185,7 +177,6 @@ textarea {
   padding: 25px 0 50px;
 }
 
-/* Footer */
 footer {
   display: flex;
   justify-content: space-around;
@@ -206,7 +197,6 @@ footer a {
   font-size: 14px;
 }
 
-/* Mobile */
 @media (max-width: 768px) {
   .nav {
     justify-content: center;
