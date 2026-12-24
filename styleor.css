@@ -31,18 +31,6 @@ a {
   padding: 20px 5%;
   background-color: #16333d;
 }
-
-.logo {
-  background-color: #b89457;
-  color: white;
-  font-family: "Times New Roman", Times, serif;
-  font-size: 24px;
-  text-decoration: none;
-  padding: 6px 12px 10px;
-  border: 2px solid #f7f3eb;
-  border-radius: 3px 3px 22px 22px;
-}
-
 .nav nav {
   display: flex;
   flex-wrap: wrap;
