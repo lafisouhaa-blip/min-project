@@ -1,162 +1,248 @@
 @import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
 
-body {
+* {
   margin: 0;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  font-family: "Lato", sans-serif;
-  background: #f7f3eb;
-  color: #40545a;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-header {
+body {
+  font-family: "Lato", Arial, sans-serif;
+  background-color: #f7f3eb;
+  color: #16333d;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Times New Roman", Times, serif;
+}
+
+a {
+  color: #16333d;
+}
+.nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px 20px;
-  background: #16333d;
-  color: white;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px 5%;
+  background-color: #16333d;
 }
 
-header h1 {
-  font-family: "Playfair Display", serif;
+.logo {
+  background-color: #b89457;
   color: white;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 24px;
+  text-decoration: none;
+  padding: 6px 12px 10px;
+  border: 2px solid #f7f3eb;
+  border-radius: 3px 3px 22px 22px;
 }
 
-nav {
+.nav nav {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 22px;
 }
 
-nav a {
+.nav nav a {
   color: white;
   text-decoration: none;
 }
 
-nav a:hover {
-  color: #b89457;
+.nav nav a:hover,
+.nav nav a.accueil {
+  color: #d9b87c;
 }
-
-main {
-  flex: 1;
-  margin: 40px;
-  padding: 30px;
-  background: #ffffff;
-}
-
-main h2 {
-  font-family: "Playfair Display", serif;
-  color: #16333d;
-}
-
-.room-container {
-  display: flex;
-  align-items: center;
-  gap: 30px;
-}
-
-.room-form {
-  flex: 1;
-}
-
-.room-image {
-  position: relative;
-  width: 1149px;
-  min-width: 0;
-  border: 3px solid #b89457;
-  border-radius: 15px;
-  overflow: hidden;
-}
-
-.room-image img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1149 / 609;
-  object-fit: cover;
-  display: block;
-  transition: opacity 1.2s;
-}
-
-.room-image .top {
-  position: absolute;
-  top: 0;
-  left: 0;
-  opacity: 0;
-}
-
-.room-image:hover .top {
-  opacity: 1;
-}
-
-td {
-  padding: 10px;
-  vertical-align: top;
-}
-
-td:first-child {
-  color: #16333d;
-}
-
-i {
-  color: #b89457;
-  width: 20px;
-  margin-right: 6px;
-}
-
-label {
-  display: block;
-  margin-bottom: 10px;
-}
-
-label[for="duration"] {
-  display: inline;
-  margin-left: 6px;
-}
-
-input[type="radio"],
-input[type="checkbox"] {
-  accent-color: #b89457;
-}
-
-select,
-input[type="number"],
-input[type="date"] {
-  width: 180px;
-  height: 26px;
-  font:
-    14px "Lato",
-    sans-serif;
-  background: #f7f3eb;
-  color: #16333d;
-  border: 1px solid #b89457;
-}
-
-input[type="submit"] {
-  padding: 10px 30px;
-  background: #16333d;
-  color: white;
+.classe1,
+.classe2 {
+  display: inline-block;
+  padding: 10px 24px;
   border: 2px solid #b89457;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
 }
 
-input[type="submit"]:hover {
-  background: #b89457;
+.classe1 {
+  background-color: #b89457;
   color: #16333d;
 }
 
-div:has(input[type="submit"]:hover) .room-image {
-  animation: rebond 0.5s infinite alternate ease-in;
-}
-
-@keyframes rebond {
-  to {
-    transform: translateY(-15px);
-  }
-}
-
-footer {
-  padding: 20px 0;
-  text-align: center;
-  background: #16333d;
+.classe2 {
+  background-color: #16333d;
   color: white;
+}
+.hotel {
+  min-height: 460px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 5%;
+  color: white;
+  background:
+    linear-gradient(rgba(22, 51, 61, 0.5), rgba(22, 51, 61, 0.5)),
+    url("https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?fm=jpg&q=60&w=1600&auto=format&fit=crop")
+      center / cover;
+}
+
+.hotel h1 {
+  font-size: 44px;
+}
+
+.hotel p {
+  font-size: 19px;
+  margin: 10px 0 25px;
+}
+p {
+  font-family: "Times New Roman", Times, serif;
+}
+.reservation-rapide {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 18px;
+  width: 90%;
+  max-width: 1000px;
+  margin: -50px auto 0;
+  padding: 25px 30px;
+  background-color: white;
+  border-top: 4px solid #b89457;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(22, 51, 61, 0.15);
+}
+
+.reservation-rapide div {
+  flex: 1;
+  min-width: 170px;
+}
+
+.reservation-rapide label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.reservation-rapide input,
+.reservation-rapide select {
+  width: 100%;
+  height: 48px;
+  padding: 0 12px;
+  border: 1px solid #d8d0c0;
+  border-radius: 5px;
+  background-color: #fcfaf6;
+  color: #16333d;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 15px;
+}
+
+.reservation-rapide .classe2 {
+  height: 48px;
+  padding: 0 35px;
+  border-radius: 5px;
+}
+
+.reservation-rapide .classe2:hover {
+  background-color: #b89457;
+  color: #16333d;
+}
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px 0;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.presentation p {
+  max-width: 650px;
+  margin: 0 auto 10px;
+}
+
+.liste {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.carte {
+  background-color: white;
+  padding-bottom: 18px;
+}
+
+.carte img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.services {
+  padding-bottom: 60px;
+}
+
+.services .liste {
+  margin-bottom: 30px;
+}
+
+.services .liste div {
+  border-top: 2px solid #b89457;
+  padding-top: 15px;
+}
+
+.services img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  margin: 10px 0;
+}
+footer {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 35px 5% 15px;
+  background-color: #16333d;
+  color: white;
+  text-align: center;
+}
+
+footer a {
+  color: white;
+}
+
+.copyright {
+  width: 100%;
+  font-size: 14px;
+}
+@media (max-width: 768px) {
+  .nav {
+    justify-content: center;
+  }
+
+  .nav nav {
+    justify-content: center;
+    order: 3;
+    width: 100%;
+  }
+
+  .hotel h1 {
+    font-size: 32px;
+  }
+
+  .liste {
+    grid-template-columns: 1fr;
+  }
 }

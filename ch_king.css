@@ -1,5 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap");
 
+/* Style général */
+
 body {
     margin: 0;
     min-height: 100vh;
@@ -10,7 +12,7 @@ body {
     color: #40545a;
 }
 
-/* Header */
+/* Header et navigation */
 
 header {
     display: flex;
@@ -44,7 +46,7 @@ h1, h2 {
     font-family: "Playfair Display", serif;
 }
 
-/* Contenu */
+/* Contenu principal */
 
 main {
     flex: 1;
@@ -58,7 +60,7 @@ h2 {
     text-align: center;
 }
 
-/* Image de la chambre */
+/* Images */
 
 .chambre {
     display: block;
@@ -87,6 +89,10 @@ h2 {
     margin: 30px auto;
 }
 
+.reviews.piscine {
+    grid-template-columns: repeat(2, 1fr);
+}
+
 article {
     background: #f7f3eb;
     padding: 20px;
@@ -104,7 +110,7 @@ article h3 {
     font-size: 22px;
 }
 
-/* Footer */
+/* Footer et icônes */
 
 footer {
     padding: 20px 0;
@@ -131,7 +137,7 @@ i {
         padding: 15px;
     }
 
-    .reviews {
+    .reviews, .reviews.piscine {
         grid-template-columns: 1fr;
     }
 
