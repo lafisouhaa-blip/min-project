@@ -1,0 +1,234 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+
+/* Style général */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Lato", sans-serif;
+    background: #f7f3eb;
+    color: #40545a;
+}
+
+/* Header et navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: #16333d;
+    color: white;
+}
+
+.logo {
+    height: 180px;
+    margin-right: 15px;
+}
+
+header h1 {
+    font-family: "Playfair Display", serif;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #b89457;
+}
+
+/* Arrière-plan */
+
+main {
+    flex: 1;
+    padding: 40px 15px;
+
+    background: linear-gradient(
+        rgba(255, 255, 255, 0.20),
+        rgba(255, 255, 255, 0.20)
+    ), url("https://images.stockcake.com/public/c/0/f/c0f06cdc-85d8-4344-9b36-d23b589df024/stylish-hotel-reception-stockcake.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Formulaire */
+
+.reservation {
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid #b89457;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+.reservation h2 {
+    font-family: "Playfair Display", serif;
+    color: #16333d;
+    text-align: center;
+    margin: 0 0 25px;
+}
+
+/* Fieldsets */
+
+fieldset {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 15px;
+    margin-bottom: 18px;
+    border: 1px solid #b89457;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+legend {
+    font-family: "Playfair Display", serif;
+    color: #16333d;
+    font-size: 18px;
+}
+
+.complet {
+    grid-column: 1 / -1;
+}
+
+/* Champs de saisie */
+
+label {
+    display: block;
+    min-width: 0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+textarea {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+    box-sizing: border-box;
+    background: #f7f3eb;
+    color: #16333d;
+    border: 1px solid #b89457;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.identite label {
+    display: inline;
+    margin-right: 15px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #b89457;
+}
+
+/* Icônes */
+
+i {
+    color: #b89457;
+    width: 20px;
+    margin-right: 6px;
+}
+
+/* Boutons */
+
+.boutons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input[type="submit"] {
+    padding: 10px 30px;
+    background: #16333d;
+    color: white;
+    border: 2px solid #b89457;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+input[type="submit"]:hover {
+    background: #b89457;
+    color: #16333d;
+}
+
+.retour {
+    padding: 10px 25px;
+    border: 2px solid #b89457;
+    color: #16333d;
+    text-decoration: none;
+}
+
+.retour:hover {
+    background: #b89457;
+    color: white;
+}
+
+/* Message de confirmation */
+
+.reservation p {
+    margin: 5px 0;
+}
+
+#confirmation {
+    display: none;
+}
+
+#confirmation:target {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    background: #f7f3eb;
+    color: #16333d;
+    border: 1px solid #b89457;
+    margin-top: 20px;
+}
+
+/* Footer */
+
+footer {
+    padding: 20px 0;
+    text-align: center;
+    background: #16333d;
+    color: white;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    fieldset {
+        grid-template-columns: 1fr;
+    }
+
+    .reservation {
+        padding: 15px;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
