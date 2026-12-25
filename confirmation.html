@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Confirmation de réservation</title>
+
+    <link rel="stylesheet" href="confirmation.css" />
+  </head>
+
+  <body>
+    <header class="nav">
+      <img
+        src="1798056837356.png"
+        alt="Logo Zina Hotel"
+        style="display: block; height: 90px; width: auto"
+      />
+      <nav>
+        <a href="accueilor.html" class="accueil">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="event.html">Événements</a>
+        <a href="avis.html">Avis</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <form class="reservation" action="#confirmation" method="get">
+        <h2>Finaliser votre réservation</h2>
+
+        <fieldset>
+          <legend>
+            <i class="fa-solid fa-user"></i>
+            Informations personnelles
+          </legend>
+
+          <label
+            >Nom :
+            <input type="text" required />
+          </label>
+
+          <label
+            >Prénom :
+            <input type="text" required />
+          </label>
+
+          <label
+            >Email :
+            <input type="email" required />
+          </label>
+
+          <label
+            >Téléphone :
+            <input type="tel" required />
+          </label>
+
+          <div class="complet identite">
+            Type de pièce d'identité :
+
+            <label>
+              <input type="radio" name="identite" value="cin" />
+              CIN
+            </label>
+
+            <label>
+              <input type="radio" name="identite" value="passeport" />
+              Passeport
+            </label>
+          </div>
+
+          <label class="complet">
+            Numéro de pièce d'identité :
+            <input type="text" />
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>
+            <i class="fa-solid fa-users"></i>
+            Informations complémentaires
+          </legend>
+
+          <label
+            >Nombre d'adultes :
+            <input type="number" min="1" value="1" required />
+          </label>
+
+          <label
+            >Nombre d'enfants :
+            <input type="number" min="0" value="0" />
+          </label>
+
+          <label class="complet">
+            Demandes particulières :
+            <textarea
+              rows="3"
+              placeholder="Écrivez vos demandes ici..."
+            ></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>
+            <i class="fa-solid fa-circle-check"></i>
+            Confirmation de réservation
+          </legend>
+
+          <p class="complet">
+            <i class="fa-solid fa-wallet"></i>
+            Mode de paiement : à l'hôtel.
+          </p>
+
+          <label class="complet">
+            <input type="checkbox" required />
+            J'accepte les conditions de réservation et d'annulation.
+          </label>
+        </fieldset>
+
+        <div class="boutons">
+          <a href="reserv.html" class="retour">
+            <i class="fa-solid fa-arrow-left"></i>
+            Retour
+          </a>
+
+          <input type="submit" value="Confirmer la réservation" />
+        </div>
+
+        <p id="confirmation">
+          <i class="fa-solid fa-circle-check"></i>
+          Réservation réussie !
+        </p>
+      </form>
+    </main>
+
+    <footer>
+      <div>
+        <h3>Contact</h3>
+        <p><a href="tel:+21693546738">+216 93 546 738</a></p>
+        <p><a href="mailto:zinahotel@gmail.com">zinahotel@gmail.com</a></p>
+      </div>
+      <div>
+        <h3>Liens utiles</h3>
+        <p><a href="services.html">Services</a></p>
+        <p><a href="reserv.html">Réservation</a></p>
+        <p><a href="contact.html">Nous contacter</a></p>
+      </div>
+      <div>
+        <h3>Suivez-nous</h3>
+        <p><a href="https://www.facebook.com">Facebook</a></p>
+        <p><a href="https://www.instagram.com">Instagram</a></p>
+      </div>
+      <p class="copyright">© 2027 Zina Hotel</p>
+    </footer>
+  </body>
+</html>

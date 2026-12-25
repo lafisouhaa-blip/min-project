@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chambre</title>
+
+    <link rel="stylesheet" href="style (1).css" />
+  </head>
+
+  <body>
+    <header class="nav">
+      <img
+        src="1798056837356.png"
+        alt="Logo Zina Hotel"
+        style="display: block; height: 90px; width: auto"
+      />
+      <nav>
+        <a href="accueilor.html" class="accueil">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="event.html">Événements</a>
+        <a href="avis.html">Avis</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Chambres</h2>
+
+      <form action="confirmation.html" method="get">
+        <div class="room-container">
+          <div class="room-form">
+            <table>
+              <tr>
+                <td>
+                  <label for="bed"
+                    ><i class="fa-solid fa-bed"></i> Type de chambre :</label
+                  >
+                </td>
+                <td>
+                  <select id="bed" name="bed">
+                    <option value="1">Chambre Standard</option>
+                    <option value="2">Chambre Deluxe</option>
+                    <option value="3">Suite</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <label for="bed"
+                    ><i class="fa-solid fa-bed"></i> Type de lit :</label
+                  >
+                </td>
+                <td>
+                  <select id="bed" name="bed">
+                    <option value="1">1 lit pour 2 personnes</option>
+                    <option value="2">2 lits pour 2 personnes</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <i class="fa-solid fa-door-closed"></i> Nombre de chambres :
+                </td>
+                <td>
+                  <input
+                    id="duration"
+                    type="number"
+                    name="duration"
+                    min="1"
+                    max="30"
+                    value="1"
+                  />
+                  <label for="duration">chambres</label>
+                </td>
+              </tr>
+              <tr>
+                <td><i class="fa-solid fa-star"></i> Catégorie :</td>
+                <td>
+                  <label
+                    ><input type="radio" name="stars" value="5" required /> 5
+                    étoiles : +180 DT</label
+                  >
+                  <label
+                    ><input type="radio" name="stars" value="4" /> 4 étoiles :
+                    +120 DT</label
+                  >
+                  <label
+                    ><input type="radio" name="stars" value="3" /> 3 étoiles :
+                    +90 DT</label
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td><i class="fa-solid fa-bell-concierge"></i> Services :</td>
+                <td>
+                  <label
+                    ><input type="checkbox" name="pool" /> Piscine : 15
+                    DT</label
+                  >
+                  <label
+                    ><input type="checkbox" checked disabled /> Petit-déjeuner
+                    inclus</label
+                  >
+                  <label
+                    ><input type="checkbox" name="dinner" /> Dîner : 15
+                    DT</label
+                  >
+                  <label><input type="checkbox" name="spa" /> Spa</label>
+                </td>
+              </tr>
+              <tr>
+                <td><i class="fa-solid fa-moon"></i> Durée du séjour :</td>
+                <td>
+                  <input
+                    id="duration"
+                    type="number"
+                    name="duration"
+                    min="1"
+                    max="30"
+                    value="1"
+                  />
+                  <label for="duration">jours</label>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <i class="fa-solid fa-calendar-days"></i> Réservation pour :
+                </td>
+                <td>
+                  <input type="date" name="checkin" />
+                </td>
+              </tr>
+            </table>
+
+            <p>
+              <small>Un lit supplémentaire entraîne des frais de +8 %.</small>
+            </p>
+            <input type="submit" value="Réserver" />
+          </div>
+
+          <div class="room-image">
+            <img
+              src="https://sunset.com/wp-content/uploads/room_Appellation-Healdsburg.jpg"
+              alt="Chambre king pour 2 personnes"
+            />
+            <img
+              class="top"
+              src="https://ssl.tzoo-img.com/images/tzoo.138436.11348.1496323.DeluxeTwoQueen_AppellationHotelHealdsburg.jpg?width=1080"
+              alt="Chambre king pour 2 personnes"
+            />
+          </div>
+        </div>
+      </form>
+    </main>
+    <footer>
+      <div>
+        <h3>Contact</h3>
+        <p><a href="tel:+21693546738">+216 93 546 738</a></p>
+        <p><a href="mailto:zinahotel@gmail.com">zinahotel@gmail.com</a></p>
+      </div>
+      <div>
+        <h3>Liens utiles</h3>
+        <p><a href="services.html">Services</a></p>
+        <p><a href="reserv.html">Réservation</a></p>
+        <p><a href="contact.html">Nous contacter</a></p>
+      </div>
+      <div>
+        <h3>Suivez-nous</h3>
+        <p><a href="https://www.facebook.com">Facebook</a></p>
+        <p><a href="https://www.instagram.com">Instagram</a></p>
+      </div>
+      <p class="copyright">© 2027 Zina Hotel</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,230 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Lato", sans-serif;
+  background: #f7f3eb;
+  color: #40545a;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px 5%;
+  background-color: #16333d;
+}
+
+.nav nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.nav nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav nav a:hover,
+.nav nav a.actif {
+  color: #d9b87c;
+}
+footer {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 35px 5% 15px;
+  background-color: #16333d;
+  color: white;
+  text-align: center;
+}
+
+/* Titres : Contact, Liens utiles, Suivez-nous */
+h3 {
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* Paragraphes */
+p {
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* Les liens */
+footer a {
+  color: white;
+}
+
+/* © 2027 Zina Hotel */
+.copyright {
+  width: 100%;
+  font-size: 14px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #16333d;
+  color: white;
+}
+
+header h1 {
+  font-family: "Times New Roman", Times, serif;
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #b89457;
+}
+
+main {
+  flex: 1;
+  margin: 40px;
+  padding: 30px;
+  background: #ffffff;
+}
+
+main h2 {
+  font-family: "Times New Roman", Times, serif;
+  color: #16333d;
+}
+
+.room-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.room-form {
+  flex: 1;
+}
+
+.room-image {
+  position: relative;
+  width: 1149px;
+  min-width: 0;
+  border: 3px solid #b89457;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.room-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1149 / 609;
+  object-fit: cover;
+  display: block;
+}
+
+.room-image .top {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.room-image:hover .top {
+  opacity: 1;
+}
+
+td {
+  padding: 10px;
+  vertical-align: top;
+}
+
+td:first-child {
+  color: #16333d;
+}
+
+i {
+  color: #b89457;
+  width: 20px;
+  margin-right: 6px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+label[for="duration"] {
+  display: inline;
+  margin-left: 6px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #b89457;
+}
+
+select,
+input[type="number"],
+input[type="date"] {
+  width: 180px;
+  height: 26px;
+  font:
+    14px "Lato",
+    sans-serif;
+  background: #f7f3eb;
+  color: #16333d;
+  border: 1px solid #b89457;
+}
+
+input[type="submit"] {
+  padding: 10px 30px;
+  background: #16333d;
+  color: white;
+  border: 2px solid #b89457;
+}
+
+input[type="submit"]:hover {
+  background: #b89457;
+  color: #16333d;
+}
+
+div:has(input[type="submit"]:hover) .room-image {
+  animation: rebond 0.5s infinite alternate ease-in;
+}
+
+@keyframes rebond {
+  to {
+    transform: translateY(-15px);
+  }
+}
+/* Colonne 1 : kol label fi star wa7ed, yabda mel nafs blasa */
+td:first-child {
+  white-space: nowrap;
+  text-align: left;
+  padding-left: 0;
+}
+
+td:first-child label {
+  margin-bottom: 0;
+}
+
+i {
+  display: inline-block;
+  margin-right: 6px;
+}
+
+/* « chambres » w « jours » bjanb l input */
+input[type="number"] {
+  width: 70px;
+}

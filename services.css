@@ -1,0 +1,303 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Times New Roman", Times, serif;
+  background: #f7f3eb;
+  color: #40545a;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px 5%;
+  background-color: #16333d;
+}
+
+.nav nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.nav nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav nav a:hover,
+.nav nav a.actif {
+  color: #d9b87c;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 35px 5% 15px;
+  background-color: #16333d;
+  color: white;
+  text-align: center;
+}
+
+/* Titres : Contact, Liens utiles, Suivez-nous */
+h3 {
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* Paragraphes */
+p {
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* Les liens */
+footer a {
+  color: white;
+}
+
+.copyright {
+  width: 100%;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    justify-content: center;
+  }
+
+  .nav nav {
+    justify-content: center;
+    order: 3;
+    width: 100%;
+  }
+}
+
+main {
+  flex: 1;
+  margin: 40px;
+  padding: 30px;
+  background: #ffffff;
+}
+
+main h2 {
+  color: #16333d;
+  font-family: "Times New Roman", Times, serif;
+  text-align: center;
+}
+
+.room-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.room-form {
+  flex: 1;
+}
+
+.room-image {
+  position: relative;
+  width: 1149px;
+  min-width: 0;
+  border: 3px solid #b89457;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.room-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1149 / 609;
+  object-fit: cover;
+  display: block;
+}
+
+.room-image .top {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+td {
+  padding: 10px;
+  vertical-align: top;
+}
+
+td:first-child {
+  color: #fafeff;
+}
+
+i {
+  color: #b89457;
+  width: 20px;
+  margin-right: 6px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+label[for="duration"] {
+  display: inline;
+  margin-left: 6px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #b89457;
+}
+
+select,
+input[type="number"],
+input[type="date"] {
+  width: 180px;
+  height: 26px;
+  font:
+    14px "Times New Roman",
+    Times,
+    serif;
+
+  background: #f7f3eb;
+  color: #16333d;
+  border: 1px solid #b89457;
+}
+
+input[type="submit"] {
+  padding: 10px 30px;
+  background: #16333d;
+  color: white;
+  border: 2px solid #b89457;
+}
+
+input[type="submit"]:hover {
+  background: #b89457;
+  color: #ffffff;
+}
+
+.services {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  column-gap: 40px;
+}
+
+.services li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #b89457;
+}
+
+.services i {
+  font-size: 28px;
+  width: 40px;
+  text-align: center;
+}
+
+.services div {
+  flex: 1;
+}
+
+.services h3 {
+  font-family: "Times New Roman", Times, serif;
+  color: #16333d;
+  margin: 0;
+}
+
+.services p {
+  margin: 4px 0 0;
+}
+
+.price {
+  font-weight: 700;
+  color: #16333d;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 220px;
+  gap: 15px;
+}
+
+.gallery figure {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border: 3px solid #b89457;
+  border-radius: 15px;
+  background: #f7f3eb;
+}
+
+.gallery .large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 10px 15px;
+  background: rgba(22, 51, 61, 0.8);
+  color: white;
+}
+
+@media (max-width: 800px) {
+  header {
+    flex-direction: column;
+  }
+
+  main {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery .large {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+/* 3 services fi star, w l Spa wa7dou fel centre */
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.services li {
+  width: calc((100% - 80px) / 3); /* 80px = zouz espaces mta3 40px */
+}
+
+@media (max-width: 800px) {
+  .services li {
+    width: 100%;
+  }
+}

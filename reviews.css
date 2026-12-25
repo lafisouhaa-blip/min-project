@@ -1,0 +1,168 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap");
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Times New Roman", Times, serif;
+  color: #40545a;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px 5%;
+  background-color: #16333d;
+}
+
+.nav nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.nav nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav nav a:hover,
+.nav nav a.actif {
+  color: #d9b87c;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 35px 5% 15px;
+  background-color: #16333d;
+  color: white;
+  text-align: center;
+}
+
+footer a {
+  color: white;
+}
+
+.copyright {
+  width: 100%;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    justify-content: center;
+  }
+
+  .nav nav {
+    justify-content: center;
+    order: 3;
+    width: 100%;
+  }
+}
+
+h1,
+h2 {
+  font-family: "Times New Roman", Times, serif;
+}
+
+main {
+  flex: 1;
+  padding: 40px 20px;
+
+  background:
+    linear-gradient(rgba(22, 51, 61, 0.5), rgba(22, 51, 61, 0.5)),
+    url("https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?fm=jpg&q=60&w=1600&auto=format&fit=crop")
+      center / cover;
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+.classe1 {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 2px solid #b89457;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.classe1 {
+  background-color: #b89457;
+  color: #16333d;
+}
+
+.intro {
+  text-align: center;
+  color: #16333d;
+  background: rgba(255, 255, 255, 0.94);
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+section {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #b89457;
+  border-radius: 12px;
+}
+
+section h2 {
+  color: #16333d;
+  margin-top: 0;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #b89457;
+}
+
+.reviews {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+article {
+  box-sizing: border-box;
+  background: #f7f3eb;
+  padding: 20px;
+  border: 1px solid #b89457;
+  border-radius: 8px;
+}
+
+article h3 {
+  color: #16333d;
+  margin-top: 0;
+}
+
+.stars {
+  color: #b89457;
+  font-size: 22px;
+}
+
+i {
+  color: #b89457;
+  margin-right: 8px;
+}
+input[type="submit"] {
+  padding: 10px 30px;
+  background: #16333d;
+  color: white;
+  border: 2px solid #b89457;
+  cursor: pointer;
+  font-family: "Times New Roman", Times, serif;
+}
