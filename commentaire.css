@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: #f7f3eb;
+  color: #16333d;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px 5%;
+  background: #16333d;
+}
+
+.nav nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.nav nav a {
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #b89457;
+  font-family: "Times New Roman", Times, serif;
+}
+
+button {
+  padding: 12px;
+  background: #16333d;
+  color: white;
+  border: 2px solid #b89457;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#succes {
+  display: none;
+  padding: 15px;
+  background: #e3efe0;
+}
+
+#succes:target {
+  display: block;
+}
+footer {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 35px 5% 15px;
+  background-color: #16333d;
+  color: white;
+  text-align: center;
+}
+
+footer a {
+  color: white;
+}
+
+.copyright {
+  width: 100%;
+  font-size: 14px;
+}
+@media (max-width: 768px) {
+  .nav {
+    justify-content: center;
+  }
+}
